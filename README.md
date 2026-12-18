@@ -6,6 +6,13 @@
 
 Откройте `index.html` в браузере. Для просмотра не требуется устанавливать зависимости или запускать сервер.
 
+## Структура
+
+- `index.html` — разметка страницы.
+- `styles/style.css` — оформление секций.
+- `styles/global.css` — общие стили.
+- `fonts/` и `images/` — шрифты и изображения.
+
 ## Репозиторий
 
 https://github.com/pashasolodyankin2006-ui/ono-tebe-nado-ad
